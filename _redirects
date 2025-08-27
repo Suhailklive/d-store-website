@@ -1,0 +1,6 @@
+# Redirect all HTTP to HTTPS
+http://d-store.in/* https://d-store.in/:splat 301!
+http://www.d-store.in/* https://www.d-store.in/:splat 301!
+
+# Single Page Application support
+/*    /index.html   200

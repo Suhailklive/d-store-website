@@ -1,0 +1,23 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.environment]
+  NODE_ENV = "production"
+
+# Force HTTPS
+[[redirects]]
+  from = "http://d-store.in/*"
+  to = "https://d-store.in/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.d-store.in/*"
+  to = "https://www.d-store.in/:splat"
+  status = 301
+  force = true
